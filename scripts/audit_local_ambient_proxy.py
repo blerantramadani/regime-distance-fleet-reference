@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Audit the turbine-local ambient-temperature signal as a sensitivity covariate.
 
-`local_ambient_temp_mean` is retained under its delivered SCADA name.  This audit
+`local_ambient_temp_mean` is the neutral name in this repository. The report
+retains the original audit decision. See docs/DATA_SCHEMA.md for the later
+operator clarification. This audit
 does not assert sensor placement or measurement semantics; it tests only
 availability, fleet consistency, annual dynamics, and post-gate agreement with
 the independently measured meteorological temperature.

@@ -1,0 +1,9 @@
+# Addendum A to the revision protocol (written before the analysis was run)
+
+Written 2026-12-09, after the reviewers' reports and before computing anything below. It completes two descriptive analyses that the OSF confirmation protocol (osf.io/vxqhk, "Descriptive, with no decision rule") listed but that were not run in the submitted version (R1.9). There is no decision rule.
+
+**A1 Gain-adjusted C1 and C2, 2021-2022.** Folds N1-N8, all five targets. Normal model, alpha and bandwidth as in `Konfirmimi_2021-2022/code/run_h1_h2.py` (unchanged 2015 functions); the run must reproduce the saved alpha, bandwidth and distance spread of `results/h1_h2/h1_h2_fold_effects.csv` (spread to 1e-9). Gains of C1 (self-inclusive residual median) and C2 (self-inclusive raw median) for shifts of 1, 2 and 3 training scales with `self_inclusive_gain` of `Chesterman_gain_2026-10-30/run_gain.py`; gain-adjusted change distance vs C1 and vs C2 as in 2015, with the 7-day block bootstrap ratio interval for C1 (2000 draws, seed 20270301 + 10000*fold + 100*target).
+
+**A2 Common state, 2021-2022.** H3 chronology of the protocol: training April-September 2021, tuning October (ridge alpha), calibration November, test December 2021-April 2022, local outdoor temperature. Common state = median of eligible finite residuals with at least four turbines. Centre = November median of the common state; threshold = 99.5th percentile of the absolute November deviation. Report per target: test point-exceedance rate of the common state, median over turbines of the specific-state (distance reference, bandwidth chosen on October as in H3) point-exceedance rate under the 99.5% rule, and the share of eligible test ambient-temperature values outside the training minimum-maximum range.
+
+Outputs go to `results_n_descriptive/`; nothing existing is overwritten.

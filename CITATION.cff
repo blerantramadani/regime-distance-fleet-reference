@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the analysis code. Include the commit identifier for the version used."
+type: software
+title: "Regime-distance fleet reference for label-free thermal condition assessment"
+authors:
+  - family-names: Ramadani
+    given-names: Blerant
+    orcid: "https://orcid.org/0000-0002-4453-9644"
+repository-code: "https://github.com/blerantramadani/regime-distance-fleet-reference"
+license: MIT
+keywords:
+  - wind turbines
+  - condition monitoring
+  - SCADA
+  - synthetic shifts
+  - fleet references

@@ -58,7 +58,7 @@ AMBIENT_SOURCES = {
     "turbine_local_proxy": {
         "column": "local_ambient_temp_mean",
         "default_start": pd.Timestamp("2015-01-01 00:00:00"),
-        "interpretation": "turbine-local ambient proxy; candidate sensitivity covariate only, pending OEM signal semantics",
+        "interpretation": "turbine-local outdoor temperature outside the nacelle, as confirmed by the operator",
     },
 }
 ALPHAS = [0.1, 1.0, 10.0, 100.0, 1000.0]
