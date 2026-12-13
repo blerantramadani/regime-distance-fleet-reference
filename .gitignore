@@ -26,3 +26,15 @@ signal_map*.json
 __pycache__/
 *.pyc
 .DS_Store
+# Local environments, input manifests and database exports
+.venv/
+.env
+.env.*
+._*
+*.accdb
+*.parquet
+*.xlsx
+*.sqlite*
+*.db
+*_manifest.json
+*.log
