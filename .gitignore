@@ -21,11 +21,15 @@ repairs_2026-09-18/Raporti_*.md
 *.mdb
 *.zip
 signal_map*.json
+revision_2026-12/figures/
+revision_2026-12/tables_generated.tex
+revision_2026-12/logs/
 
 # Python
 __pycache__/
 *.pyc
 .DS_Store
+
 # Local environments, input manifests and database exports
 .venv/
 .env
