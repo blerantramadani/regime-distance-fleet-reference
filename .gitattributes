@@ -1,0 +1,3 @@
+# Preserve the original protocol bytes when checking SHA-256 across platforms.
+PROTOCOL*.md text eol=lf
+*.sha256 text eol=lf
